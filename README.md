@@ -45,7 +45,7 @@ Today, I work as a **Solution Engineer** building multi-tenant SaaS on edge infr
 - **Languages:** Python · TypeScript · JavaScript · SQL · C
 - **AI & LLM:** MCP (Model Context Protocol) · Multimodal RAG · `pgvector` · AI Agents & Tool Calling · LLM Evals
 - **Frontend:** React · TanStack Router & Query · Tailwind CSS · React Hook Form · Zod · i18next
-- **Backend & Edge:** Hono · Cloudflare Workers & D1 · Drizzle ORM · Node.js (Fastify, NestJS) · Flask · REST APIs · Multi-tenancy, RBAC/PBAC, Audit Trails
+- **Backend & Edge:** Hono · Cloudflare Workers & D1 · Drizzle ORM · Node.js (Fastify, NestJS) · FastAPI · Flask · REST APIs · Multi-tenancy, RBAC/PBAC, Audit Trails
 - **Data & Industrial IoT:** MQTT · OPC-UA · RS485 · Kafka · dbt · PostgreSQL · InfluxDB · MySQL/MariaDB · Grafana · Power BI
 - **Platform & Tooling:** Docker · Linux · Nginx · Git · GitLab CI/CD · Turborepo · Bun
 
